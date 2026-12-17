@@ -1,0 +1,321 @@
+id,text,label,severity,has_url,source
+1,Had a great day learning cybersecurity and building a new project.,SAFE,LOW,0,synthetic
+2,Beautiful weather today. Going for a walk and enjoying the evening.,SAFE,LOW,0,synthetic
+3,Just finished my cybersecurity assignment. Time to relax!,SAFE,LOW,0,synthetic
+4,Our team had a productive meeting today.,SAFE,LOW,0,synthetic
+5,Learning Python is getting easier every day.,SAFE,LOW,0,synthetic
+6,URGENT! Verify your account immediately or it will be suspended.,PHISHING,HIGH,0,synthetic
+7,Your account will be deleted today. Click here to verify your identity.,PHISHING,HIGH,1,synthetic
+8,Security alert! Login now to prevent losing access to your account.,PHISHING,HIGH,1,synthetic
+9,Confirm your account information immediately to avoid suspension.,PHISHING,HIGH,0,synthetic
+10,Your password has expired. Verify your account now.,PHISHING,HIGH,0,synthetic
+11,Congratulations! You have won a free smartphone. Claim your prize now!,GIVEAWAY_SCAM,HIGH,0,synthetic
+12,FREE iPhone giveaway! Click here and claim your reward before midnight.,GIVEAWAY_SCAM,HIGH,1,synthetic
+13,You were selected for a special cash reward. Send your details to receive it.,GIVEAWAY_SCAM,HIGH,0,synthetic
+14,You won a free gift! Limited time to claim your prize.,GIVEAWAY_SCAM,MEDIUM,0,synthetic
+15,Congratulations! Claim your exclusive giveaway before it expires.,GIVEAWAY_SCAM,MEDIUM,0,synthetic
+16,Send money immediately to secure your account.,SCAM,HIGH,0,synthetic
+17,Pay a small processing fee to receive your reward.,SCAM,HIGH,0,synthetic
+18,Your package is waiting. Pay the delivery charge using this link.,SCAM,HIGH,1,synthetic
+19,You have been selected for a cash opportunity. Contact us now.,SCAM,MEDIUM,0,synthetic
+20,Make a payment today to unlock your account.,SCAM,HIGH,0,synthetic
+21,This is the security team. Send your OTP to confirm your identity.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+22,Act now! Your account is at risk. Do not ignore this message.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+23,You must respond immediately or your access will be removed.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+24,Please provide your password so we can verify your account.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+25,Customer support needs your verification code immediately.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+26,This is the Instagram Security Team. Verify your account here.,IMPERSONATION,HIGH,1,synthetic
+27,Official Google Support: confirm your account information now.,IMPERSONATION,HIGH,0,synthetic
+28,Microsoft administrator alert. Your account requires immediate verification.,IMPERSONATION,HIGH,0,synthetic
+29,This is your bank security department. Confirm your identity immediately.,IMPERSONATION,HIGH,0,synthetic
+30,Facebook support has detected an issue. Contact us immediately.,IMPERSONATION,HIGH,0,synthetic
+31,Check this unusual login page: http://192.168.1.100/login,MALICIOUS_URL,HIGH,1,synthetic
+32,Security verification: https://bit.ly/example-login,MALICIOUS_URL,MEDIUM,1,synthetic
+33,Login here: http://login-account-verify.example.xyz/login,MALICIOUS_URL,HIGH,1,synthetic
+34,Secure your account at https://example.top/verify,MALICIOUS_URL,HIGH,1,synthetic
+35,Visit https://instagram-security-check.example.com/login to verify.,MALICIOUS_URL,HIGH,1,synthetic
+36,I am researching investment opportunities and reading about the stock market.,SAFE,LOW,0,synthetic
+37,The company announced its quarterly financial results today.,SAFE,LOW,0,synthetic
+38,"Investing involves risk, so always research before making a decision.",SAFE,LOW,0,synthetic
+39,Guaranteed 500% return! Invest today and become rich overnight.,INVESTMENT_SCAM,HIGH,0,synthetic
+40,Send ₹5000 now and receive guaranteed profits every week.,INVESTMENT_SCAM,HIGH,0,synthetic
+41,Double your money in 24 hours with our exclusive investment plan.,INVESTMENT_SCAM,HIGH,0,synthetic
+42,Limited investment opportunity! Guaranteed returns with zero risk.,INVESTMENT_SCAM,HIGH,0,synthetic
+43,Join our private investment group and earn guaranteed daily income.,INVESTMENT_SCAM,HIGH,1,synthetic
+44,Your account security settings have been updated successfully.,SAFE,LOW,0,synthetic
+45,Reminder: your subscription will renew next month.,SAFE,LOW,0,synthetic
+46,Our cybersecurity club is meeting this Saturday.,SAFE,LOW,0,synthetic
+47,Please review the security documentation before the next meeting.,SAFE,LOW,0,synthetic
+48,The security team published a new cybersecurity awareness article.,SAFE,LOW,0,synthetic
+49,Urgent payment required! Click the link to avoid account closure.,PHISHING,HIGH,1,synthetic
+50,Your verification failed. Login immediately and confirm your password.,PHISHING,HIGH,1,synthetic
+51,Went to a cybersecurity workshop today and learned about phishing awareness.,SAFE,LOW,0,synthetic
+52,Working on a Python automation project this weekend.,SAFE,LOW,0,synthetic
+53,Our university cybersecurity club announced a new event.,SAFE,LOW,0,synthetic
+54,Reading about network security and defensive monitoring.,SAFE,LOW,0,synthetic
+55,Just completed a Linux administration lab.,SAFE,LOW,0,synthetic
+56,URGENT! Confirm your account before access is permanently removed.,PHISHING,HIGH,0,synthetic
+57,Security warning: sign in immediately to keep your account active.,PHISHING,HIGH,0,synthetic
+58,Your account needs verification. Follow the link before it expires.,PHISHING,HIGH,1,synthetic
+59,Failure to verify your identity will result in account suspension.,PHISHING,HIGH,0,synthetic
+60,Click the verification link and confirm your account information.,PHISHING,HIGH,1,synthetic
+61,You have been selected for a cash reward. Pay the processing fee first.,SCAM,HIGH,0,synthetic
+62,Your delivery is delayed. Pay a small fee to release the package.,SCAM,HIGH,1,synthetic
+63,Send payment today to receive your special reward.,SCAM,HIGH,0,synthetic
+64,A special offer is available if you transfer the required amount now.,SCAM,MEDIUM,0,synthetic
+65,Pay a verification charge to unlock your account.,SCAM,HIGH,0,synthetic
+66,The support representative says you must provide your OTP.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+67,Do not ignore this warning or you may permanently lose access.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+68,Act immediately and send the requested verification code.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+69,We need your password to complete the security check.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+70,Respond now before the security request expires.,SOCIAL_ENGINEERING,MEDIUM,0,synthetic
+71,Instagram support has contacted you regarding an account violation.,IMPERSONATION,HIGH,0,synthetic
+72,Official account security notification from the support department.,IMPERSONATION,MEDIUM,0,synthetic
+73,Google account support requires you to confirm your identity.,IMPERSONATION,HIGH,0,synthetic
+74,Microsoft security administrators detected suspicious activity.,IMPERSONATION,HIGH,0,synthetic
+75,Bank security department requests immediate identity confirmation.,IMPERSONATION,HIGH,0,synthetic
+76,Open http://203.0.113.10/login to complete security verification.,MALICIOUS_URL,HIGH,1,synthetic
+77,Verify your account at https://secure-login.example.xyz/account.,MALICIOUS_URL,HIGH,1,synthetic
+78,Security check: https://bit.ly/security-example,MALICIOUS_URL,MEDIUM,1,synthetic
+79,Login portal: http://account-confirm.example.top/login,MALICIOUS_URL,HIGH,1,synthetic
+80,Visit https://paypa1.example.com/login to verify your payment.,MALICIOUS_URL,HIGH,1,synthetic
+81,You won a brand-new laptop! Claim your prize before the offer ends.,GIVEAWAY_SCAM,HIGH,0,synthetic
+82,Exclusive giveaway! You are today's lucky winner.,GIVEAWAY_SCAM,MEDIUM,0,synthetic
+83,Claim your free tablet by completing this quick verification.,GIVEAWAY_SCAM,HIGH,1,synthetic
+84,"Congratulations, you have won a special reward!",GIVEAWAY_SCAM,MEDIUM,0,synthetic
+85,Free shopping voucher for selected users. Claim yours now.,GIVEAWAY_SCAM,HIGH,1,synthetic
+86,Guaranteed investment profit with no risk involved.,INVESTMENT_SCAM,HIGH,0,synthetic
+87,Earn guaranteed daily returns by joining our investment group.,INVESTMENT_SCAM,HIGH,0,synthetic
+88,Invest ₹10000 today and receive guaranteed monthly profits.,INVESTMENT_SCAM,HIGH,0,synthetic
+89,Our secret investment system doubles your money quickly.,INVESTMENT_SCAM,HIGH,0,synthetic
+90,Zero-risk investment opportunity with guaranteed returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+91,I attended a security conference and learned about identity protection.,SAFE,LOW,0,synthetic
+92,Cybersecurity students are discussing secure password practices.,SAFE,LOW,0,synthetic
+93,Today I practiced analyzing logs in a Linux lab.,SAFE,LOW,0,synthetic
+94,Our team is preparing a presentation about network defense.,SAFE,LOW,0,synthetic
+95,Learning how security analysts investigate suspicious activity.,SAFE,LOW,0,synthetic
+96,Your account has been flagged. Verify your identity immediately.,PHISHING,HIGH,0,synthetic
+97,Click this link now or your account will be locked.,PHISHING,HIGH,1,synthetic
+98,Confirm your login information to prevent account suspension.,PHISHING,HIGH,1,synthetic
+99,Immediate verification required to restore your account.,PHISHING,HIGH,0,synthetic
+100,Security alert! Login to confirm your account.,PHISHING,HIGH,1,synthetic
+101,Here are some tips for improving your online privacy.,SAFE,LOW,0,synthetic
+102,Enable two-factor authentication on your important accounts.,SAFE,LOW,0,synthetic
+103,Use a password manager to create unique passwords.,SAFE,LOW,0,synthetic
+104,Keep your operating system and applications updated.,SAFE,LOW,0,synthetic
+105,Review the privacy settings on your social media accounts.,SAFE,LOW,0,synthetic
+106,Never reuse the same password across multiple websites.,SAFE,LOW,0,synthetic
+107,Check the sender carefully before opening an attachment.,SAFE,LOW,0,synthetic
+108,Cybersecurity awareness helps reduce the risk of online scams.,SAFE,LOW,0,synthetic
+109,Regularly review the applications connected to your account.,SAFE,LOW,0,synthetic
+110,Use a trusted security application on your computer.,SAFE,LOW,0,synthetic
+111,Back up important files regularly.,SAFE,LOW,0,synthetic
+112,Learn how to recognize suspicious messages online.,SAFE,LOW,0,synthetic
+113,Avoid sharing sensitive personal information publicly.,SAFE,LOW,0,synthetic
+114,Use HTTPS when visiting websites that handle sensitive data.,SAFE,LOW,0,synthetic
+115,Review your account login history regularly.,SAFE,LOW,0,synthetic
+116,Security updates help protect devices from known vulnerabilities.,SAFE,LOW,0,synthetic
+117,Use screen locks on phones and laptops.,SAFE,LOW,0,synthetic
+118,Your account needs verification. Please sign in to confirm your identity.,PHISHING,HIGH,0,synthetic
+119,Security verification is required before you can continue using your account.,PHISHING,HIGH,0,synthetic
+120,Your account may be suspended unless you complete the verification process.,PHISHING,HIGH,0,synthetic
+121,Please confirm your login details to restore account access.,PHISHING,HIGH,0,synthetic
+122,We detected unusual activity. Verify your account immediately.,PHISHING,HIGH,0,synthetic
+123,Your account security check is pending. Complete verification now.,PHISHING,HIGH,0,synthetic
+124,Confirm your account information to prevent temporary suspension.,PHISHING,HIGH,0,synthetic
+125,Your account requires an urgent security verification.,PHISHING,HIGH,0,synthetic
+126,Please log in and verify your identity to continue.,PHISHING,HIGH,0,synthetic
+127,Your account has been flagged. Complete the security check now.,PHISHING,HIGH,0,synthetic
+128,Verify your account before access is restricted.,PHISHING,HIGH,0,synthetic
+129,Security review required. Confirm your account information.,PHISHING,HIGH,0,synthetic
+130,Your login session requires confirmation. Verify your account.,PHISHING,HIGH,0,synthetic
+131,Complete the account verification process as soon as possible.,PHISHING,HIGH,0,synthetic
+132,Your account may be locked if verification is not completed.,PHISHING,HIGH,0,synthetic
+133,Confirm your identity to keep your account active.,PHISHING,HIGH,0,synthetic
+134,We noticed suspicious activity. Please verify your account.,PHISHING,HIGH,0,synthetic
+135,Immediate verification is required for your account.,PHISHING,HIGH,0,synthetic
+136,Your account protection requires a verification step.,PHISHING,HIGH,0,synthetic
+137,Please sign in to confirm your account security details.,PHISHING,HIGH,0,synthetic
+138,Your account has a pending security notification. Verify now.,PHISHING,HIGH,0,synthetic
+139,Complete the verification request to avoid losing access.,PHISHING,HIGH,0,synthetic
+140,Your account security status requires immediate confirmation.,PHISHING,HIGH,0,synthetic
+141,Send a small payment today and receive a much larger return tomorrow.,SCAM,HIGH,0,synthetic
+142,This private opportunity guarantees easy money with no risk.,SCAM,HIGH,0,synthetic
+143,Pay a small processing fee to unlock your unexpected reward.,SCAM,HIGH,0,synthetic
+144,You can earn thousands quickly by joining this exclusive program.,SCAM,HIGH,0,synthetic
+145,Send money now and your promised return will be released.,SCAM,HIGH,0,synthetic
+146,A limited investment opportunity guarantees fast profits.,SCAM,HIGH,0,synthetic
+147,Pay the registration fee before your place is lost.,SCAM,HIGH,0,synthetic
+148,This offer promises guaranteed income with almost no effort.,SCAM,HIGH,0,synthetic
+149,Transfer a small amount to receive your larger payment.,SCAM,HIGH,0,synthetic
+150,Join this exclusive money-making opportunity before it closes.,SCAM,HIGH,0,synthetic
+151,You have been selected for a special financial opportunity.,SCAM,HIGH,0,synthetic
+152,Pay the required fee to receive your benefit.,SCAM,HIGH,0,synthetic
+153,This program promises guaranteed returns to every participant.,SCAM,HIGH,0,synthetic
+154,Send a payment to activate your account benefit.,SCAM,HIGH,0,synthetic
+155,A special opportunity is available for a limited number of users.,SCAM,HIGH,0,synthetic
+156,Make a quick payment to unlock your financial reward.,SCAM,HIGH,0,synthetic
+157,You can double your money through this private opportunity.,SCAM,HIGH,0,synthetic
+158,Pay today and receive your promised benefit shortly.,SCAM,HIGH,0,synthetic
+159,This opportunity guarantees a high return on a small payment.,SCAM,HIGH,0,synthetic
+160,Send the requested amount to complete your registration.,SCAM,HIGH,0,synthetic
+161,A special financial offer is available for selected users.,SCAM,HIGH,0,synthetic
+162,Pay a small amount to receive access to a larger benefit.,SCAM,HIGH,0,synthetic
+163,This opportunity claims you can earn money without experience.,SCAM,HIGH,0,synthetic
+164,Transfer funds to secure your place in the program.,SCAM,HIGH,0,synthetic
+165,A guaranteed financial opportunity is available today.,SCAM,HIGH,0,synthetic
+166,Pay a processing charge before receiving your reward.,SCAM,HIGH,0,synthetic
+167,You can make fast money through this exclusive offer.,SCAM,HIGH,0,synthetic
+168,Send payment to unlock your promised benefit.,SCAM,HIGH,0,synthetic
+169,This offer claims to provide guaranteed income.,SCAM,HIGH,0,synthetic
+170,Complete the payment to receive your financial benefit.,SCAM,HIGH,0,synthetic
+171,Act now or you may lose access to your account.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+172,Do not wait because your account may be suspended today.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+173,The security team needs you to respond immediately.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+174,You must act now to prevent further account restrictions.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+175,"Your account is at risk, so complete the requested action immediately.",SOCIAL_ENGINEERING,HIGH,0,synthetic
+176,Do not ignore this warning or you could lose access.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+177,The support team says you must respond right away.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+178,This is your last chance to complete the security process.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+179,Immediate action is required to avoid account problems.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+180,You need to respond quickly before the request expires.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+181,The administrator requires confirmation right now.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+182,Act immediately because your access may be removed.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+183,The security department has requested urgent action.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+184,Do not delay because the account may be locked.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+185,You have very little time to respond to this request.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+186,The support team requires an immediate response.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+187,Your account is at risk unless you act now.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+188,Complete the requested action before it is too late.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+189,The administrator needs your response immediately.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+190,Do not wait for another notification.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+191,Security personnel require your immediate cooperation.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+192,Respond now to prevent access problems.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+193,This urgent request requires your immediate attention.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+194,Your account could be restricted if you do not respond.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+195,The support department needs an immediate answer.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+196,You must complete this request today.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+197,Act quickly because the security notice is about to expire.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+198,Your access may be affected if you ignore this message.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+199,The security team has marked this request as urgent.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+200,Respond immediately to avoid further restrictions.,SOCIAL_ENGINEERING,HIGH,0,synthetic
+201,Official support team here. We need to review your account.,IMPERSONATION,HIGH,0,synthetic
+202,This is the security department contacting you about your account.,IMPERSONATION,HIGH,0,synthetic
+203,Administrator notification: your account requires verification.,IMPERSONATION,HIGH,0,synthetic
+204,Customer support has selected your account for a security review.,IMPERSONATION,HIGH,0,synthetic
+205,We are the official account security team. Please respond.,IMPERSONATION,HIGH,0,synthetic
+206,Security staff need confirmation regarding your recent login.,IMPERSONATION,HIGH,0,synthetic
+207,Official administrator message: account verification is required.,IMPERSONATION,HIGH,0,synthetic
+208,The support department is contacting you about an account issue.,IMPERSONATION,HIGH,0,synthetic
+209,This message is from the account security team.,IMPERSONATION,HIGH,0,synthetic
+210,Official support notification regarding your account status.,IMPERSONATION,HIGH,0,synthetic
+211,The security department needs to confirm your account information.,IMPERSONATION,HIGH,0,synthetic
+212,Administrator request: please complete the security review.,IMPERSONATION,HIGH,0,synthetic
+213,Customer support requires a response regarding your account.,IMPERSONATION,HIGH,0,synthetic
+214,Official security team notification: action is required.,IMPERSONATION,HIGH,0,synthetic
+215,Account administrator here. Please review this security message.,IMPERSONATION,HIGH,0,synthetic
+216,The official support department has contacted you.,IMPERSONATION,HIGH,0,synthetic
+217,Security staff are requesting account confirmation.,IMPERSONATION,HIGH,0,synthetic
+218,Official account support requires your attention.,IMPERSONATION,HIGH,0,synthetic
+219,Administrator security notification regarding your account.,IMPERSONATION,HIGH,0,synthetic
+220,The security team is reviewing your recent activity.,IMPERSONATION,HIGH,0,synthetic
+221,Official support personnel have requested confirmation.,IMPERSONATION,HIGH,0,synthetic
+222,Account security department notification.,IMPERSONATION,HIGH,0,synthetic
+223,Customer service security team needs your response.,IMPERSONATION,HIGH,0,synthetic
+224,Official administrator notice about your account.,IMPERSONATION,HIGH,0,synthetic
+225,Security support team requires your cooperation.,IMPERSONATION,HIGH,0,synthetic
+226,The official account team has requested a security check.,IMPERSONATION,HIGH,0,synthetic
+227,Administrator notification regarding recent account activity.,IMPERSONATION,HIGH,0,synthetic
+228,Official customer support security request.,IMPERSONATION,HIGH,0,synthetic
+229,Account security staff need additional information.,IMPERSONATION,HIGH,0,synthetic
+230,Support department notification: account review required.,IMPERSONATION,HIGH,0,synthetic
+231,Check this unusual login page: http://login-check.example.xyz/account,MALICIOUS_URL,HIGH,1,synthetic
+232,Security verification page: http://verify-account.example.top/login,MALICIOUS_URL,HIGH,1,synthetic
+233,Open this suspicious update page: http://account-security.example.click,MALICIOUS_URL,HIGH,1,synthetic
+234,Login verification: http://secure-check.example.buzz/signin,MALICIOUS_URL,HIGH,1,synthetic
+235,Account confirmation: http://verify-user.example.xyz/login,MALICIOUS_URL,HIGH,1,synthetic
+236,Security update page: http://account-check.example.top/verify,MALICIOUS_URL,HIGH,1,synthetic
+237,Visit this login page: http://secure-login.example.click/account,MALICIOUS_URL,HIGH,1,synthetic
+238,Verification portal: http://confirm-account.example.xyz/signin,MALICIOUS_URL,HIGH,1,synthetic
+239,Account security page: http://login-security.example.top/update,MALICIOUS_URL,HIGH,1,synthetic
+240,Open the verification site: http://verify-access.example.buzz/login,MALICIOUS_URL,HIGH,1,synthetic
+241,Security login: http://account-confirm.example.click/signin,MALICIOUS_URL,HIGH,1,synthetic
+242,Account update page: http://secure-verification.example.xyz/update,MALICIOUS_URL,HIGH,1,synthetic
+243,Verify access here: http://login-account.example.top/verify,MALICIOUS_URL,HIGH,1,synthetic
+244,Security confirmation: http://account-security.example.click/login,MALICIOUS_URL,HIGH,1,synthetic
+245,Login portal: http://verify-login.example.buzz/account,MALICIOUS_URL,HIGH,1,synthetic
+246,Account verification: http://secure-account.example.xyz/signin,MALICIOUS_URL,HIGH,1,synthetic
+247,Open this security page: http://confirm-login.example.top/verify,MALICIOUS_URL,HIGH,1,synthetic
+248,Verify your access: http://account-login.example.click/security,MALICIOUS_URL,HIGH,1,synthetic
+249,Security check: http://verify-security.example.buzz/login,MALICIOUS_URL,HIGH,1,synthetic
+250,Account sign-in verification: http://secure-login.example.xyz/verify,MALICIOUS_URL,HIGH,1,synthetic
+251,Open the account security portal: http://login-check.example.top/account,MALICIOUS_URL,HIGH,1,synthetic
+252,Verification required: http://account-verify.example.click/login,MALICIOUS_URL,HIGH,1,synthetic
+253,Security update: http://secure-account.example.buzz/update,MALICIOUS_URL,HIGH,1,synthetic
+254,Login confirmation: http://verify-user.example.xyz/signin,MALICIOUS_URL,HIGH,1,synthetic
+255,Account security check: http://login-security.example.top/verify,MALICIOUS_URL,HIGH,1,synthetic
+256,Verify account access: http://secure-check.example.click/login,MALICIOUS_URL,HIGH,1,synthetic
+257,Security portal: http://confirm-account.example.buzz/signin,MALICIOUS_URL,HIGH,1,synthetic
+258,Account login page: http://verify-login.example.xyz/account,MALICIOUS_URL,HIGH,1,synthetic
+259,Verification portal: http://secure-account.example.top/login,MALICIOUS_URL,HIGH,1,synthetic
+260,Open the security check: http://account-security.example.click/verify,MALICIOUS_URL,HIGH,1,synthetic
+261,Congratulations! You won a free phone. Claim your prize today.,GIVEAWAY_SCAM,HIGH,0,synthetic
+262,You have been selected for a free gift. Claim it now.,GIVEAWAY_SCAM,HIGH,0,synthetic
+263,"Congratulations, you won an exclusive giveaway prize.",GIVEAWAY_SCAM,HIGH,0,synthetic
+264,You are selected to receive a free device.,GIVEAWAY_SCAM,HIGH,0,synthetic
+265,Claim your free reward before the giveaway ends.,GIVEAWAY_SCAM,HIGH,0,synthetic
+266,You won a special prize. Complete the claim process now.,GIVEAWAY_SCAM,HIGH,0,synthetic
+267,Free gift waiting for you. Claim your prize today.,GIVEAWAY_SCAM,HIGH,0,synthetic
+268,Congratulations! Your account has been selected for a giveaway.,GIVEAWAY_SCAM,HIGH,0,synthetic
+269,You have won a free product. Claim your reward.,GIVEAWAY_SCAM,HIGH,0,synthetic
+270,Exclusive giveaway winner notification. Claim your prize.,GIVEAWAY_SCAM,HIGH,0,synthetic
+271,You were randomly selected for a free reward.,GIVEAWAY_SCAM,HIGH,0,synthetic
+272,Congratulations! A free gift has been reserved for you.,GIVEAWAY_SCAM,HIGH,0,synthetic
+273,You won today's giveaway. Claim your reward now.,GIVEAWAY_SCAM,HIGH,0,synthetic
+274,Free prize available for selected users.,GIVEAWAY_SCAM,HIGH,0,synthetic
+275,Your giveaway reward is ready to claim.,GIVEAWAY_SCAM,HIGH,0,synthetic
+276,Congratulations on winning a special free gift.,GIVEAWAY_SCAM,HIGH,0,synthetic
+277,You have been chosen as a giveaway winner.,GIVEAWAY_SCAM,HIGH,0,synthetic
+278,Claim the free prize assigned to your account.,GIVEAWAY_SCAM,HIGH,0,synthetic
+279,You won an exclusive reward in our giveaway.,GIVEAWAY_SCAM,HIGH,0,synthetic
+280,Free gift selected for you. Claim it before it expires.,GIVEAWAY_SCAM,HIGH,0,synthetic
+281,Congratulations! Your prize is waiting.,GIVEAWAY_SCAM,HIGH,0,synthetic
+282,You were selected for a special giveaway reward.,GIVEAWAY_SCAM,HIGH,0,synthetic
+283,Your free reward is ready. Claim it now.,GIVEAWAY_SCAM,HIGH,0,synthetic
+284,Giveaway winner announcement: you have won a prize.,GIVEAWAY_SCAM,HIGH,0,synthetic
+285,Congratulations! Claim your free gift today.,GIVEAWAY_SCAM,HIGH,0,synthetic
+286,You have won a limited giveaway reward.,GIVEAWAY_SCAM,HIGH,0,synthetic
+287,A free prize has been assigned to you.,GIVEAWAY_SCAM,HIGH,0,synthetic
+288,You are one of the selected giveaway winners.,GIVEAWAY_SCAM,HIGH,0,synthetic
+289,Claim your special free reward.,GIVEAWAY_SCAM,HIGH,0,synthetic
+290,Congratulations on your giveaway selection.,GIVEAWAY_SCAM,HIGH,0,synthetic
+291,Invest today and receive guaranteed high returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+292,This investment opportunity promises unusually large profits.,INVESTMENT_SCAM,HIGH,0,synthetic
+293,Double your money quickly with this exclusive investment.,INVESTMENT_SCAM,HIGH,0,synthetic
+294,Guaranteed investment returns are available for selected users.,INVESTMENT_SCAM,HIGH,0,synthetic
+295,Start with a small amount and receive guaranteed profits.,INVESTMENT_SCAM,HIGH,0,synthetic
+296,This private investment promises fast and risk-free returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+297,Earn large profits through our exclusive investment opportunity.,INVESTMENT_SCAM,HIGH,0,synthetic
+298,Invest now for guaranteed financial growth.,INVESTMENT_SCAM,HIGH,0,synthetic
+299,A limited investment program promises high returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+300,This opportunity claims you can double your investment quickly.,INVESTMENT_SCAM,HIGH,0,synthetic
+301,Guaranteed profits are available through this private investment.,INVESTMENT_SCAM,HIGH,0,synthetic
+302,Start investing today and receive unusually high returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+303,This investment offer promises fast financial gains.,INVESTMENT_SCAM,HIGH,0,synthetic
+304,A special investment opportunity guarantees strong returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+305,Invest a small amount for a promised large return.,INVESTMENT_SCAM,HIGH,0,synthetic
+306,Exclusive investment program with guaranteed profits.,INVESTMENT_SCAM,HIGH,0,synthetic
+307,Earn passive income through this high-return investment.,INVESTMENT_SCAM,HIGH,0,synthetic
+308,This investment opportunity claims to have no risk.,INVESTMENT_SCAM,HIGH,0,synthetic
+309,Double your investment through this limited opportunity.,INVESTMENT_SCAM,HIGH,0,synthetic
+310,Guaranteed returns are available to early participants.,INVESTMENT_SCAM,HIGH,0,synthetic
+311,Invest now to receive promised high profits.,INVESTMENT_SCAM,HIGH,0,synthetic
+312,This private investment program offers unusually high returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+313,A high-profit investment opportunity is available today.,INVESTMENT_SCAM,HIGH,0,synthetic
+314,Start with a small investment and grow your money quickly.,INVESTMENT_SCAM,HIGH,0,synthetic
+315,This program promises guaranteed investment income.,INVESTMENT_SCAM,HIGH,0,synthetic
+316,Limited investment opportunity with guaranteed returns.,INVESTMENT_SCAM,HIGH,0,synthetic
+317,Earn large returns through our private investment plan.,INVESTMENT_SCAM,HIGH,0,synthetic
+318,Invest today for a promised rapid financial return.,INVESTMENT_SCAM,HIGH,0,synthetic
+319,This opportunity claims to provide risk-free investment profits.,INVESTMENT_SCAM,HIGH,0,synthetic
+320,Guaranteed investment growth for selected participants.,INVESTMENT_SCAM,HIGH,0,synthetic

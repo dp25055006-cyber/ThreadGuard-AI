@@ -1,0 +1,12 @@
+.env
+.env.*
+-Uri
+zip.rar
+ThreadGuard-AI_tree.txt
+threadguard_tree.txt
+.pytest_cache/
+backup/
+data/threadguard.db
+venv/
+__pycache__/
+*.py[cod]

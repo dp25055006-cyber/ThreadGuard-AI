@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ThreadGuard AI</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- ==========================================
+         LEFT SIDEBAR
+         ========================================== -->
+
+    <aside class="sidebar">
+
+        <!-- ThreadGuard Logo -->
+
+        <div class="brand-block">
+
+            <div class="brand-mark">
+                TG
+            </div>
+
+            <div>
+
+                <div class="brand-name">
+                    ThreadGuard
+                </div>
+
+                <div class="brand-subtitle">
+                    AI SECURITY
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav
+            class="sidebar-nav"
+            aria-label="Main navigation"
+        >
+
+            <button
+                class="nav-item active"
+                data-page="dashboard"
+            >
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-page="analyzer"
+            >
+                <span class="nav-icon">⌕</span>
+                <span>Threat Analyzer</span>
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-page="history"
+            >
+                <span class="nav-icon">◷</span>
+                <span>Analysis History</span>
+            </button>
+
+            
+
+
+            <button
+                class="nav-item"
+                data-page="reports"
+            >
+                <span class="nav-icon">▤</span>
+                <span>Reports</span>
+            </button>
+
+
+           
+                
+            </button>
+
+        </nav>
+
+
+        <!-- Detection Engine -->
+
+        <div
+            class="engine-status"
+            id="engineStatus"
+        >
+
+            <span class="status-dot"></span>
+
+            <div>
+
+                <strong>
+                    Detection Engine
+                </strong>
+
+                <span id="engineStatusText">
+                    Online
+                </span>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+         ========================================== -->
+
+    <main class="main-content">
+
+
+        <!-- Top bar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <span class="eyebrow">
+                    THREADGUARD AI
+                </span>
+
+                <span
+                    class="topbar-context"
+                    id="topbarContext"
+                >
+                    Security Operations
+                </span>
+
+            </div>
+
+
+            
+
+        </header>
+
+
+        <!-- ======================================
+             DASHBOARD
+             ====================================== -->
+
+        <div
+            id="page-dashboard"
+            class="page active-page"
+        >
+
+            <section class="page-heading">
+
+                <h1>
+                    Threat Detection Center
+                </h1>
+
+                <p>
+                    AI-powered security analysis for Threads content
+                </p>
+
+            </section>
+
+
+            <!-- Dashboard summary -->
+
+            <section
+                class="dashboard-summary"
+                id="dashboardSummary"
+            >
+
+                <article class="metric-card">
+
+                    <span>
+                        Total Analyses
+                    </span>
+
+                    <strong id="dashTotal">
+                        0
+                    </strong>
+
+                    <small>
+                        Posts analyzed
+                    </small>
+
+                </article>
+
+
+                <article class="metric-card high-card">
+
+                    <span>
+                        High Risk
+                    </span>
+
+                    <strong id="dashHigh">
+                        0
+                    </strong>
+
+                    <small>
+                        Potential threats
+                    </small>
+
+                </article>
+
+
+                <article class="metric-card medium-card">
+
+                    <span>
+                        Medium Risk
+                    </span>
+
+                    <strong id="dashMedium">
+                        0
+                    </strong>
+
+                    <small>
+                        Suspicious content
+                    </small>
+
+                </article>
+
+
+                <article class="metric-card low-card">
+
+                    <span>
+                        Low Risk
+                    </span>
+
+                    <strong id="dashLow">
+                        0
+                    </strong>
+
+                    <small>
+                        Likely safe
+                    </small>
+
+                </article>
+
+            </section>
+
+
+            <!-- Recent Analyses -->
+
+            <section class="dashboard-grid">
+
+                <article class="panel recent-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                ACTIVITY
+                            </span>
+
+                            <h2>
+                                Recent Analyses
+                            </h2>
+
+                        </div>
+
+
+                        <button
+                            class="text-button"
+                            data-page-link="history"
+                        >
+                            View all
+                        </button>
+
+                    </div>
+
+
+                    <div class="table-wrap">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>#</th>
+
+                                    <th>
+                                        Post Content
+                                    </th>
+
+                                    <th>
+                                        Risk
+                                    </th>
+
+                                    <th>
+                                        Level
+                                    </th>
+
+                                    <th>
+                                        Date &amp; Time
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody id="recentAnalysesBody"></tbody>
+
+                        </table>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Risk Distribution -->
+
+                <article class="panel chart-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                OVERVIEW
+                            </span>
+
+                            <h2>
+                                Risk Distribution
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="donut-layout">
+
+                        <div
+                            class="donut"
+                            id="dashboardDonut"
+                        >
+
+                            <div>
+
+                                <strong id="donutTotal">
+                                    0
+                                </strong>
+
+                                <span>
+                                    Total
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            class="legend"
+                            id="dashboardLegend"
+                        ></div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- Threat Categories -->
+
+            <section class="panel category-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <span class="section-kicker">
+                            THREAT LANDSCAPE
+                        </span>
+
+                        <h2>
+                            Threat Categories
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="category-bars"
+                    id="dashboardCategories"
+                ></div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ======================================
+             THREAT ANALYZER
+             ====================================== -->
+
+        <div
+            id="page-analyzer"
+            class="page"
+        >
+
+            <section class="page-heading">
+
+                <h1>
+                    Analyze Threads Content
+                </h1>
+
+                <p>
+                    Submit a Threads post for comprehensive security analysis.
+                </p>
+
+            </section>
+
+
+            <!-- Analysis Module -->
+
+            <section class="panel analyzer-module">
+
+                <div class="module-header">
+
+                    <div>
+
+                        <span class="section-kicker">
+                            ANALYSIS MODULE
+                        </span>
+
+                        <h2>
+                            Thread Content
+                        </h2>
+
+                    </div>
+
+
+                    <span class="ready-pill">
+                        ● READY
+                    </span>
+
+                </div>
+
+
+                <textarea
+                    id="postText"
+                    maxlength="5000"
+                    placeholder="Paste Threads post content here..."
+                ></textarea>
+
+
+                <div class="input-footer">
+
+                    <span id="characterCount">
+                        0 / 5000
+                    </span>
+
+
+                    <button
+                        id="analyzeButton"
+                        class="primary-button"
+                    >
+                        Analyze Threat
+                    </button>
+                    <button
+                        id="clearAnalyzerButton"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        Clear
+                    </button>
+                </div>
+
+
+                <div
+                    id="analysisProgress"
+                    class="analysis-progress hidden"
+                ></div>
+
+
+                <div
+                    id="errorMessage"
+                    class="error hidden"
+                ></div>
+
+            </section>
+
+
+            <!-- Analysis Results -->
+
+            <section
+                id="resultSection"
+                class="result-stack hidden"
+            >
+
+
+                <!-- Security Assessment -->
+
+                <article class="panel assessment-panel">
+
+                    <div class="module-header">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                SECURITY ASSESSMENT
+                            </span>
+
+                            <h2>
+                                Analysis Result
+                            </h2>
+
+                        </div>
+
+
+                        <span
+                            id="riskBadge"
+                            class="risk-badge"
+                        >
+                            LOW
+                        </span>
+
+                    </div>
+
+
+                    <div class="assessment-layout">
+
+                        <div class="score-block">
+
+                            <div
+                                class="score-ring"
+                                id="scoreRing"
+                            >
+
+                                <div>
+
+                                    <strong id="riskScore">
+                                        0
+                                    </strong>
+
+                                    <span>
+                                        /100
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <b>
+                                FINAL RISK SCORE
+                            </b>
+
+                        </div>
+
+
+                        <div class="assessment-copy">
+
+                            <h3 id="riskLevelText">
+                                LOW
+                            </h3>
+
+
+                            <p id="assessmentText"></p>
+
+
+                            <div class="assessment-box">
+
+                                <span>
+                                    SECURITY ASSESSMENT
+                                </span>
+
+                                <p id="recommendationSummary"></p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Detection Signals -->
+
+                <article class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                DETECTION SIGNALS
+                            </span>
+
+                            <h2>
+                                Security Analysis Layers
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="signals-grid"
+                        id="detectionSignals"
+                    ></div>
+
+                </article>
+
+
+                <!-- Explanation -->
+
+                <article class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                EXPLANATION
+                            </span>
+
+                            <h2>
+                                Why This Content Is Risky
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="riskReasons"
+                        class="reason-list"
+                    ></div>
+
+                </article>
+
+
+                <!-- Recommendation -->
+
+                <article class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                RECOMMENDED ACTION
+                            </span>
+
+                            <h2>
+                                Security Recommendation
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="recommendation-box"
+                        id="recommendation"
+                    ></div>
+
+                </article>
+
+
+                <!-- Original Thread -->
+
+                <article class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                ANALYZED CONTENT
+                            </span>
+
+                            <h2>
+                                Original Thread
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <pre
+                        id="analyzedPost"
+                        class="original-thread"
+                    ></pre>
+
+                </article>
+
+            </section>
+
+        </div>
+
+
+        <!-- ======================================
+             ANALYSIS HISTORY
+             ====================================== -->
+
+        <div
+            id="page-history"
+            class="page"
+        >
+
+            <section class="page-heading">
+
+                <h1>
+                    Analysis History
+                </h1>
+
+                <p>
+                    Review previous ThreadGuard security assessments.
+                </p>
+
+            </section>
+
+
+            
+
+
+            <section class="panel">
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <span class="section-kicker">
+                            STORED ANALYSES
+                        </span>
+                    </div>
+                </div>  
+                        <section class="panel filter-panel">
+                            <div class="panel-heading">
+                                <div>
+                                    <span class="section-kicker">
+                                        HISTORY FILTERS
+                                    </span>
+
+                                    <h2>
+                                        Filter Assessments
+                                    </h2>
+                                </div>
+                            </div>
+
+                            <div class="filter-grid">
+
+                                <label>
+                                    Risk Level
+
+                                    <select id="historyRiskFilter">
+                                        <option value="ALL">
+                                            All Levels
+                                        </option>
+
+                                        <option value="HIGH">
+                                            High
+                                        </option>
+
+                                        <option value="MEDIUM">
+                                            Medium
+                                        </option>
+
+                                        <option value="LOW">
+                                            Low
+                                        </option>
+                                    </select>
+                                </label>
+
+
+                                <label>
+                                    Date
+
+                                    <input
+                                        type="date"
+                                        id="historyDateFilter"
+                                    >
+                                </label>
+
+                                
+                                    <button
+                                        id="applyHistoryFilters"
+                                        class="secondary-button"
+                                        type="button"
+                                    >
+                                        Apply Filters
+                                    </button>
+
+                                    <button
+                                        id="clearHistoryFilters"
+                                        class="secondary-button"
+                                        type="button"
+                                    >
+                                        Clear Filters
+                                    </button>
+                               
+
+                            </div>
+                        </section>
+
+                        <h2>
+                            Previous Assessments
+                        </h2>
+
+                    
+
+
+                    
+
+                
+
+
+                <div class="table-wrap">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>#</th>
+
+                                <th>
+                                    Post Content
+                                </th>
+
+                                <th>
+                                    Score
+                                </th>
+
+                                <th>
+                                    Level
+                                </th>
+
+                                <th>
+                                    ML
+                                </th>
+
+                                <th>
+                                    TI
+                                </th>
+
+                                <th>
+                                    Date &amp; Time
+                                </th>
+                                
+                                <th>
+                                    Action
+                                </th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="historyBody"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <section
+                id="historyDetail"
+                class="panel hidden"
+            ></section>
+
+        </div>
+
+
+        
+
+        <!-- ======================================
+             REPORTS
+             ====================================== -->
+
+        <div
+            id="page-reports"
+            class="page"
+        >
+
+            <section class="page-heading">
+
+                <h1>
+                    Security Statistics
+                </h1>
+
+                <p>
+                     Monitor analysis activity, risk distribution, detected threats, and security trends.
+                </p>
+
+            </section>
+
+
+            <!-- Filters -->
+
+            <section class="panel filter-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <span class="section-kicker">
+                            REPORT FILTERS
+                        </span>
+
+                        <h2>
+                            Filter Results
+                        </h2>
+
+                    </div>
+
+
+                    <div class="report-export-actions">
+                        
+                    </div>
+
+                </div>
+
+
+                <div class="filter-grid">
+
+                    <label>
+
+                        Risk Level
+
+                        <select id="reportRiskFilter">
+
+                            <option value="ALL">
+                                All Levels
+                            </option>
+
+                            <option value="HIGH">
+                                High
+                            </option>
+
+                            <option value="MEDIUM">
+                                Medium
+                            </option>
+
+                            <option value="LOW">
+                                Low
+                            </option>
+
+                        </select>
+
+                    </label>
+
+
+                    <label>
+
+                        Search post
+
+                        <input
+                            id="reportSearch"
+                            type="text"
+                            placeholder="Search analyzed content"
+                        >
+
+                    </label>
+
+
+                    <label>
+
+                        From
+
+                        <input
+                            id="reportFrom"
+                            type="date"
+                        >
+
+                    </label>
+
+
+                    <label>
+
+                        To
+
+                        <input
+                            id="reportTo"
+                            type="date"
+                        >
+
+                    </label>
+                    <label></label>
+                    <div class="filter-actions">
+                        <button
+                            id="applyReportFilters"
+                            class="primary-button"
+                        >
+                            Apply Filters
+                        </button>
+                        <button
+                            id="clearReportFilters"
+                            class="secondary-button"
+                            type="button"
+                        >
+                            Clear Filters
+                        </button>
+                        <button
+                                id="exportReport"
+                                class="primary-button"
+                                type="button"
+                            >
+                                Export CSV
+                            </button>
+
+                            <button
+                                id="exportReportPDFNew"
+                                class="secondary-button"
+                                type="button"
+                            >
+                                Export PDF
+                            </button>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Report summary -->
+
+            <section class="dashboard-summary">
+
+                <article class="metric-card">
+
+                    <span>
+                        Filtered Analyses
+                    </span>
+
+                    <strong id="reportTotal">
+                        0
+                    </strong>
+
+                    <small>
+                        Matching records
+                    </small>
+
+                </article>
+
+
+                <article class="metric-card high-card">
+
+                    <span>
+                        High Risk
+                    </span>
+
+                    <strong id="reportHigh">
+                        0
+                    </strong>
+
+                    <small>
+                        Matching findings
+                    </small>
+
+                </article>
+
+
+                <article class="metric-card medium-card">
+
+                    <span>
+                        Medium Risk
+                    </span>
+
+                    <strong id="reportMedium">
+                        0
+                    </strong>
+
+                    <small>
+                        Matching findings
+                    </small>
+
+                </article>
+
+
+                <article class="metric-card low-card">
+
+                    <span>
+                        Low Risk
+                    </span>
+
+                    <strong id="reportLow">
+                        0
+                    </strong>
+
+                    <small>
+                        Matching findings
+                    </small>
+
+                </article>
+                <article class="metric-card threat-card">
+
+                    <span>
+                        Threats Detected
+                    </span>
+
+                    <strong id="reportThreats">
+                        0
+                    </strong>
+
+                    <small>
+                        High and medium findings
+                    </small>
+
+                </article>
+
+
+<article class="metric-card url-card">
+
+    <span>
+        URLs Analyzed
+    </span>
+
+    <strong id="reportUrls">
+        0
+    </strong>
+
+    <small>
+        URLs found in analyzed content
+    </small>
+
+</article>
+            </section>
+
+
+            <!-- Report charts -->
+
+            <section class="dashboard-grid">
+
+                <article class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                RISK PROFILE
+                            </span>
+
+                            <h2>
+                                Risk Distribution
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="report-donut-wrap">
+
+                        <div
+                            class="donut large"
+                            id="reportDonut"
+                        >
+
+                            <div>
+
+                                <strong id="reportDonutTotal">
+                                    0
+                                </strong>
+
+                                <span>
+                                    Total
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            class="legend"
+                            id="reportLegend"
+                        ></div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <span class="section-kicker">
+                                ACTIVITY
+                            </span>
+
+                            <h2>
+                                Analysis Trend
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="trendChart"
+                        class="trend-chart"
+                    ></div>
+
+                </article>
+
+            </section>
+
+
+            <!-- Category report -->
+
+            <section class="panel">
+
+                <div class="panel-heading">
+
+                    <div>
+
+                        <span class="section-kicker">
+                            THREAT MIX
+                        </span>
+
+                        <h2>
+                            Risk Categories
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="reportCategories"
+                    class="category-bars"
+                ></div>
+
+            </section>
+
+        </div>
+
+
+    </main>
+
+</div>
+
+
+<script src="/static/app.js"></script>
+<script src="/static/report_pdf.js"></script>
+</body>
+</html>
